@@ -1,1 +1,1 @@
-Welcome to the activeadmin wiki!
+Welcome to the activeadmin wiki! :)
